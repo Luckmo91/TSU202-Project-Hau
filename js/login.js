@@ -1,5 +1,5 @@
 window.addEventListener("resize", function(){
-  let h2Update = document.getElementsByTagName("h2")[0];
+  let h2Update = document.getElementsByTagName("h2")[0];///chọn thẻ h2 đầu tiên
 
   if (window.innerWidth <= 576){
      h2Update.innerText = "Đăng nhập tài khoản để sử dụng dịch vụ";
@@ -7,15 +7,15 @@ window.addEventListener("resize", function(){
     h2Update.innerText= "Đăng nhập tài khoản để sử dụng hệ thống quản lý";
   }
 })
-let email = document.getElementById("email");
-let password = document.getElementById("password");
+// let email = document.getElementById("email");
+// let password = document.getElementById("password");
 let form = document.getElementById("form-register");
 
 form.addEventListener("submit" , function(event){
   event.preventDefault();
   let emailValue = form.email.value.trim();
   let passValue = form.password.value.trim();
-  let users = JSON.parse(localStorage.getItem("users")) || [];
+  let users = JSON.parse(localStorage.getItem("users")) || []; //// vào localStorage tìm dữ liệu
   /////email không để trống ///
   if (emailValue === ""){
      alert("Hãy nhập email đăng ký");

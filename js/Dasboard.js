@@ -1,7 +1,7 @@
-// let isLogin = localStorage.getItem("isLogin");
-// if (!isLogin) {
-//     location.href ="login.html";
-// }
+let isLogin = localStorage.getItem("isLogin");
+if (!isLogin) {
+    location.href ="login.html";
+}
 
 
 let btnLogout = document.getElementById("btn-logout");

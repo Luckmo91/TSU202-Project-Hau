@@ -178,6 +178,10 @@ formDelete.addEventListener("submit", (e) => {
         products = products.filter((c) => c.id !== idToDelete);      
         localStorage.setItem("products", JSON.stringify(products));
         alert("Xoá thành công!");
+        const totalPages = Math.ceil(products.length / itemsPerPage);
+        if (currentPage > totalPages && currentPage > 1) {
+            currentPage = totalPages;
+        }
         renderCategories(products);
         deleteModel.style.display = "none";
     }

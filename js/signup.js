@@ -1,9 +1,4 @@
 let users = JSON.parse(localStorage.getItem("users")) || [];
-let lastName = document.getElementById("lastname");
-let firstName = document.getElementById("firstname");
-let email = document.getElementById("email");
-let password = document.getElementById("password");
-let confirm = document.getElementById("confirm");
 let term = document.getElementById("term");
 let form = document.getElementById("form-register");
 
