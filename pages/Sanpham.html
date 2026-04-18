@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý danh sách sản phẩm</title>
+    <link rel="stylesheet" href="Sanpham.css">
+</head>
+<body>
+     <div class="container">
+        <div class="sidebar">
+            <h3> <img src="../img/ecomrce.png" alt="" width="16px" height="16px">Ecommerce</h3>
+            <ul>
+                <li><img src="../img/Home.png" alt="" width="16px" height="16px"><a href="Thongke.html">Thống kê</a></li>
+                <li ><img src="../img/Cash.png" alt="" width="16px" height="16px"><a href="Danhmuc.html">Danh mục</a> </li>
+                <li class="option"><img src="../img/product.png" alt="" width="16px" height="16px"><a href="Sanpham.html" class="option">Sản phẩm</a></li>
+            </ul>
+        </div>
+        <div class="list">
+             <div class="avatar">
+                <img src="../img/Vector.png" alt="" width="14px" height="16px">
+                <button id="btn-logout" ><img src="../img/Ellipse 6.png" alt="" width="36px" height="36px"></button>
+             </div>
+             <hr class="separator">
+             <div class="menu">               
+             <h2>Sản phẩm</h2>
+             <button class="btnNewlist">Thêm mới sản phẩm</button>
+             </div>
+             <div class="filter" >
+                <select name="" id="" class="status">
+                    <option value="">Lọc theo danh mục</option>
+                    <option value="">Mã sản phẩm</option>
+                </select>
+                <select name="" id="filter-status" class="status">
+                    <option value="all">Lọc theo trạng thái</option>
+                    <option value="Đang hoạt động">Đang hoạt động</option>
+                    <option value="Ngừng hoạt động">Ngừng hoạt động</option>
+                </select>
+                <div class="search">
+                    <input type="text" class="search-input" placeholder="Tìm kiếm sản phẩm theo tên🔍" id="input-search">
+                </div>
+             </div>
+             <table>
+                <thead>
+                    <tr>
+                        <th>Mã sản phẩm <img src="" alt="" width="12px" height="12px"></th>
+                        <th>Tên sản phẩm<img src="../img/arrow-down.png" alt="" width="12px" height="12px"></th>
+                        <th>Giá<img src="../img/arrow-down.png" alt="" width="12px" height="12px"></th>
+                        <th>Số lượng <img src="" alt="" width="12px" height="12px"></th>
+                        <th>Giảm giá<img src="" alt="" width="12px" height="12px"></th>
+                        <th>Trạng thái<img src="" alt="" width="12px" height="12px"></th>
+                        <th>Chức năng<img src="." alt="" width="12px" height="12px"></th>
+                    </tr>
+                </thead>
+                <tbody id="table-categories"> </tbody>
+             </table>
+             <footer class="footer">
+                <div id="pagination" class="pagination"></div>
+             </footer> 
+            </div>
+     </div>
+
+
+<!-- //////////////////////////Thêm mới sản phẩm///////////////////////// -->
+     <div class="categoryModel">
+        <div class="model">
+         <div class="newCategory">
+            <h2>Thêm mới sản phẩm</h2>
+            <button class="closeCategory">&times;</button>
+         </div>  
+         <form action="" id="form-addProduct">
+            <div class="codeNameProduct">
+            <div class="product">
+            <label for="">Mã sản phẩm <span class="star">*</span></label> <br>
+            <input type="text" placeholder="Nhập mã sản phẩm " class="codeCategory" name="productId"> <br>
+             <span class="noInputCode">Mã sản phẩm không được để trống</span> <br> 
+            </div>
+            <div class="product">
+            <label for="">Tên sản phẩm <span class="star">*</span> </label> <br>
+            <input type="text" placeholder="Nhập tên sản phẩm " class="nameCategory" name="productName"> <br>
+            <span class="noInputName">Tên sản phẩm không được để trống</span> <br>
+            </div>
+            </div>
+            <div class="phoneStatus">
+            <div class="listPhone">
+            <label for="">Danh mục <span class="star">*</span></label> <br>
+            <input type="text" placeholder="Điện thoại" class="phoneCategory"> 
+            </div>
+            <div class="statusRadio">
+            <label for="" class="statusPositon">Trạng thái</label> <br>
+            <input type="radio" class="radio" name="status" value="Đang hoạt động" checked>Đang hoạt động
+            <input type="radio" class="radio" name="status" value="Ngừng hoạt động">Ngừng hoạt động
+            </div>
+            </div>
+            <div class="filter-container">
+                <div class="item">
+                    <label for="">Số lượng</label> <br>
+                    <select id="" class="itemSelect" name="itemNumber">
+                        <option value="1" >1</option>
+                        <option value="2" >2</option>
+                        <option value="3" >3</option>
+                    </select>
+                </div>
+                <div class="price">
+                    <label for="">Giá</label> <br>
+                    <select  id="" class="priceSelect" name="itemPrice">
+                        <option value="5.000.000" >5.000.000</option>
+                        <option value="10.000.000" >10.000.000</option>
+                        <option value="20.000.000" >20.000.000</option>
+                    </select>
+                </div>
+                <div class="discount">
+                    <label for="">Giảm giá</label> <br>
+                    <select id="" class="discountSelect" name="itemDiscount">
+                        <option value="0%" >0%</option>
+                        <option value="5%" >5%</option>
+                        <option value="10%" >10%</option>
+                    </select>
+                </div>
+            </div>
+            <div class="image">
+            <label for="">Hình ảnh <span class="star">*</span></label> <br>
+            <input type="text" placeholder="" class="imageCategory"> 
+            </div>
+             <div class="detail">
+            <label for="">Chi tiết sản phẩm</label> <br>
+            <input type="text" placeholder="" class="detailCategory"> 
+            </div> 
+            <hr class="hr">            
+            <div class="categoryFooter">
+            <button type="button" class="btnCategory" id="cancel">Huỷ</button>
+            <button type="submit" class="btnCategory" id="addCategory">Thêm</button>
+            </div>
+         </form> 
+        </div>
+     </div>
+<!-- /////////////////////////////////Update sản phẩm ///////////////////// -->
+     <div class="updateModel">
+        <div class="model">
+         <div class="newCategory">
+            <h2>Cập nhật sản phẩm</h2>
+            <button class="closeCategory" id="closeUpdate" >&times;</button>
+         </div>  
+         <form action="" id="form-updateProduct">
+            <div class="codeNameProduct">
+            <div class="product">
+            <label for="">Mã sản phẩm <span class="star">*</span></label> <br>
+            <input type="text" placeholder="Nhập mã sản phẩm " class="codeUpdate" name="productId" > <br>
+             <span class="noUpdateCode">Mã sản phẩm không được để trống</span> <br> 
+            </div>
+            <div class="product">
+            <label for="">Tên sản phẩm <span class="star">*</span> </label> <br>
+            <input type="text" placeholder="Nhập tên sản phẩm " class="nameUpdate" name="productName" > <br>
+            <span class="noUpdateName" >Tên sản phẩm không được để trống</span> <br>
+            </div>
+            </div>
+<!--  -->
+            <div class="phoneStatus">
+            <div class="listPhone">
+            <label for="">Danh mục <span class="star">*</span></label> <br>
+            <input type="text" placeholder="Điện thoại" class="phoneCategory"> 
+            </div>
+            <div class="statusRadio">
+            <label for="" class="statusPositon">Trạng thái</label> <br>
+            <input type="radio" class="radio" name="status" value="Đang hoạt động" >Đang hoạt động
+            <input type="radio" class="radio" name="status" value="Ngừng hoạt động">Ngừng hoạt động
+            </div>
+            </div>
+<!--  -->
+            <div class="filter-container">
+                <div class="item">
+                    <label for="">Số lượng</label> <br>
+                    <select id="" class="itemSelect" name="itemNumber">
+                        <option value="1" >1</option>
+                        <option value="2" >2</option>
+                        <option value="3" >3</option>
+                    </select>
+                </div>
+                <div class="price">
+                    <label for="">Giá</label> <br>
+                    <select  id="" class="priceSelect" name="itemPrice">
+                        <option value="5.000.000" >5.000.000</option>
+                        <option value="10.000.000" >10.000.000</option>
+                        <option value="20.000.000" >20.000.000</option>
+                    </select>
+                </div>
+                <div class="discount">
+                    <label for="">Giảm giá</label> <br>
+                    <select id="" class="discountSelect" name="itemDiscount">
+                        <option value="0%" >0%</option>
+                        <option value="5%" >5%</option>
+                        <option value="10%" >10%</option>
+                    </select>
+                </div>
+            </div>
+<!--  -->
+            <div class="image">
+            <label for="">Hình ảnh <span class="star">*</span></label> <br>
+            <input type="text" placeholder="" class="imageCategory"> 
+            </div>
+             <div class="detail">
+            <label for="">Chi tiết sản phẩm</label> <br>
+            <input type="text" placeholder="" class="detailCategory"> 
+            </div> 
+            <hr class="hr">            
+            <div class="categoryFooter">
+            <button type="button" class="btnCategory" id="cancelUpdate">Huỷ</button>
+            <button type="submit" class="btnCategory" id="addCategory">Sửa</button>
+            </div>
+         </form> 
+        </div>
+     </div>
+<!-- /////form xóa //// -->
+<div class="deleteModel">
+    <div class="model1">
+     <div class="icon-warning">
+    <span>!</span>
+    </div>
+    <h2>Xác nhận</h2><br>
+    <p style="color: #BCC0CA;">Bạn có chắc chắn muốn xóa sản phẩm <strong>Táo đỏ</strong> khỏi hệ thống không?</p><br>
+    <hr><br>
+  <form action="" id="form-delete">
+     <div class="actions">
+   <button type="button" class="btnCancel" name="btnCancel" id="btnCancel" >Hủy</button>
+    <button type="submit" class="btnDelete" name="btnDelete">Xóa</button>
+    </div>
+    </form>
+    </div>
+    </div>
+     <script src="../js/Sanpham.js"></script>
+</body>
+</html>

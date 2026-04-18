@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý danh mục sản phẩm</title>
+    <link rel="stylesheet" href="Danhmuc.css">
+</head>
+<body>
+     <div class="container">
+        <div class="sidebar">
+            <h3> <img src="../img/ecomrce.png" alt="" width="16px" height="16px">Ecommerce</h3>
+            <ul>
+                <li><img src="../img/Home.png" alt="" width="16px" height="16px"><a href="Thongke.html">Thống kê</a></li>
+                <li class="option"><img src="../img/Cash.png" alt="" width="16px" height="16px"><a href="Danhmuc.html" class="option">Danh mục</a> </li>
+                <li><img src="../img/product.png" alt="" width="16px" height="16px"><a href="Sanpham.html">Sản phẩm</a></li>
+            </ul>
+        </div>
+        <div class="list">
+             <div class="avatar">
+                <img src="../img/Vector.png" alt="" width="14px" height="16px">
+                <button id="btn-logout" ><img src="../img/Ellipse 6.png" alt="" width="36px" height="36px"></button>
+             </div>
+             <hr class="separator">
+             <div class="menu">               
+             <h2>Danh mục</h2>
+             <button class="btnNewlist">Thêm mới danh mục</button>
+             </div>
+             <div class="filter" >
+                <select name="" id="filter-status" class="status">
+                    <option value="all">Tất cả</option>
+                    <option value="Đang hoạt động">Đang hoạt động</option>
+                    <option value="Ngừng hoạt động">Ngưng hoạt động</option>
+                </select>
+                <div class="search">
+                    <input type="text" class="search-input" placeholder="Tìm kiếm danh mục theo tên🔍" id="input-search">
+                </div>
+             </div>
+             <table>
+                <thead>
+                    <tr>
+                        <th>Mã danh mục <img src="../img/arrow-down.png" alt="" width="12px" height="12px"></th>
+                        <th>Tên danh mục<img src="../img/arrow-down.png" alt="" width="12px" height="12px" id="sort-name"></th>
+                        <th>Trạng thái<img src="../img/arrow-down.png" alt="" width="12px" height="12px"></th>
+                        <th>Chức năng<img src="../img/arrow-down.png" alt="" width="12px" height="12px"></th>
+                    </tr>
+                </thead>
+                <tbody id="table-categories"> </tbody>
+             </table>
+             <footer class="footer">
+               <div id="pagination" class="pagination"></div>
+             </footer> 
+            </div>
+     </div>
+     <div class="categoryModel">
+        <div class="model">
+         <div class="newCategory">
+            <h2>Thêm mới danh mục</h2>
+            <button class="closeCategory" >&times;</button>
+         </div>  
+         <form action="" id="form-addProduct">
+            <label for="">Mã danh mục <span class="star">*</span></label>
+            <input type="text" placeholder="Nhập mã danh mục " class="codeCategory" name="productId"> <br>
+            <span class="noInputCode">Mã danh mục không được để trống</span> <br>
+            <label for="">Tên danh mục <span class="star">*</span> </label> <br>
+            <input type="text" placeholder="Nhập tên danh mục " class="nameCategory" name="productName"><br>
+             <span class="noInputName">Tên danh mục không được để trống</span> <br>
+            <label for="">Trạng thái</label>
+            <div class="statusRadio">
+            <input type="radio" class="radio" name="status" value="Đang hoạt động" >Đang hoạt động
+            <input type="radio" class="radio" name="status" value="Ngừng hoạt động">Ngừng hoạt động
+            </div>
+
+            <div class="categoryFooter">
+            <button type="button" class="btnCategory" id="cancel">Huỷ</button>
+            <button type="submit" class="btnCategory" id="addCategory">Thêm</button>
+            </div>
+         </form> 
+        </div>
+     </div>
+<!-- ////Update///////  -->
+     <div class="updateModel">
+        <div class="model">
+         <div class="newCategory">
+            <h2>Cập nhật danh mục</h2>
+            <button class="closeCategory" id="closeUpdate" >&times;</button>
+         </div>  
+         <form action="" id="form-updateProduct">
+            <label for="">Mã danh mục <span class="star">*</span></label>
+            <input type="text" placeholder="Nhập mã danh mục " class="codeUpdate" name="productId"> <br>
+            <span class="noUpdateCode">Mã danh mục không được để trống</span> <br>
+            <label for="">Tên danh mục <span class="star">*</span> </label> <br>
+            <input type="text" placeholder="Nhập tên danh mục " class="nameUpdate" name="productName"><br>
+             <span class="noUpdateName">Tên danh mục không được để trống</span> <br>
+            <label for="">Trạng thái</label>
+            <div class="statusRadio1">
+            <input type="radio" class="radio" name="status" value="Đang hoạt động">Đang hoạt động
+            <input type="radio" class="radio" name="status" value="Ngừng hoạt động">Ngừng hoạt động
+            </div>
+            <div class="categoryFooter">
+            <button type="button" class="btnCategory" id="cancelUpdate">Huỷ</button>
+            <button type="submit" class="btnCategory" id="addCategory">Lưu</button>
+            </div>
+         </form> 
+        </div>
+     </div>
+      <!-- /////form xóa //// -->
+      <div class="deleteModel">
+         <div class="model1">
+          <div class="icon-warning">
+         <span>!</span>
+     </div>
+     <h2>Xác nhận</h2><br>
+     <p style="color:#BCC0CA ;">Bạn có chắc chắn muốn xóa sản phẩm <strong>Táo đỏ</strong>khỏi hệ thống không?</p><br>
+     <hr><br>
+     <form action="" id="form-delete">
+      <div class="actions">
+      <button type="button" class="btnCancel" name="btnCancel" id="btnCancel" >Hủy</button>
+      <button type="submit" class="btnDelete" name="btnDelete">Xóa</button>
+     </div>
+     </form>
+      </div>
+      </div>
+
+     <script src="../js/Danhmuc.js"></script>
+</body>
+</html>

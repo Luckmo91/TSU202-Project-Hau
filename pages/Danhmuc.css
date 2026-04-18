@@ -1,0 +1,377 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+}
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    background-color:#F6F8F9 ;
+    width:240px;
+    height: 900px;
+    padding: 10px;
+}
+h3{
+    position: relative;
+    left: 5px;
+}
+.sidebar ul{
+    list-style: none;
+}
+
+.sidebar li{
+    display: flex;
+    align-items: center;
+    padding: 5px;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+a.option {
+    color: #0E73F6 ;
+}
+li.option {
+    background-color:#D7EDFF;
+    border-radius: 4px;
+}
+li:hover{
+    background-color:#D7EDFF;
+    color: #0E73F6 ;
+    width: 120px;
+    border-radius: 4px;
+}
+
+li:hover a{
+color: #0E73F6 ;
+}
+
+.list {
+    flex: 1;
+    background-color: #FFFFFF;
+    padding: 10px;
+}
+.avatar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+}
+.separator{
+    background-color:  #EEF1F3;
+}
+.menu {
+    display: flex;
+    justify-content: space-between;
+}
+.btnNewlist {
+    color: #F6F8F9;
+    background-color:#4094F7 ;
+    width: 186px;
+    height: 40px;
+    border-radius: 8px;
+    border: 1px solid;
+    border-color: #4094F7;
+}
+.filter {
+    display: flex;
+    justify-content: flex-end;
+    margin: 5px;
+    gap: 10px;
+}
+.status {
+    width: 259px ;
+    height: 40px;
+    border-radius: 8px;
+    border: 1px solid;
+    border-color: #E7EAEE;
+}
+.search-input {
+    width: 254px;
+    height: 40px;
+    border-radius: 8px;
+     border: 1px solid;
+    border-color: #E7EAEE;
+}
+table{
+     border: none;
+     width: 100%;
+     margin: 10px;
+     border-collapse: collapse;
+}
+th {
+    background-color: #F9FAFB;
+    border: 1px solid #F9FAFB;
+    color: #475467;  
+    padding: 15px; 
+    font-weight: 500;
+    font: inherit;
+    text-align: left;
+}
+td {
+    text-align: left;
+    padding: 15px;
+    font-weight: 500;
+    font: inherit;
+}
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;          
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.status-active {
+    background-color: #E6FDF5; 
+    color: #10B981;           
+}
+.status-active .status-dot {
+    background-color: #10B981; 
+}
+
+.status-inactive {
+    background-color: #FEF2F2; 
+    color: #EF4444;           
+}
+.status-inactive .status-dot {
+    background-color: #EF4444; 
+}
+
+.delete {
+    background: none;
+    border: none;
+}
+.edit {
+    background: none;
+    border: none;
+}
+.footer {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+.number {
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+    border-color: #D8DAE5;
+    background-color: #FFFFFF; 
+}
+.number:hover{
+    background-color: #0066FF;
+    color: #D7EDFF;
+}
+
+.categoryModel {   
+    display: none;
+    position: fixed;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.5); 
+    justify-content: center;
+    align-items: center;
+}
+
+.updateModel {   
+    display: none;
+    position: fixed;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.5); 
+    justify-content: center;
+    align-items: center;
+}
+
+
+.model{
+    background-color:#FFFFFF ;
+    border-radius: 8px;
+    width: 700px; height: 417px;
+}
+.newCategory {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 5px;
+}
+.closeCategory {
+    cursor: pointer;
+    background-color: #FFFFFF; 
+    border: none;
+    font-size: 24px;
+}
+.star {
+    color: #B91C1C;
+}
+
+form label{
+      margin: 10px;
+}
+form input, form select {
+    width: 651px; height: 44px;
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #D0D5DD;
+    border-radius: 6px;
+}
+.categoryFooter {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+.statusRadio {
+    display: flex;
+    align-items: center;
+}
+.radio {
+    width: 16px;
+    height: 16px;
+}
+.btnCategory{
+    width: 72px;
+    height: 44px;
+    border-radius: 8px;
+    border: 1px solid;
+    border-color: #D8DAE5;
+    background-color: #FFFFFF; 
+}
+.btnCategory:hover {
+    color: #F6F8F9;
+    background-color:#4094F7 ;
+    width: 72px;
+    height: 44px;
+    border-radius: 8px;
+    border: 1px solid;
+    border-color: #4094F7;
+}
+.noInputCode , .noUpdateCode {
+    display: none;
+    color: #B91C1C;
+    margin: 5px;
+    font-size: 12px;
+}
+.noInputName , .noUpdateName{
+    display: none;
+    color: #B91C1C;
+    margin: 5px;
+    font-size: 12px;
+}
+#btn-logout {
+    background: none;
+    border: none;
+}
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+.pagination-btn {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.pagination-btn.active {
+    background-color: #0E73F6;
+    color: white;
+    border-color: #0E73F6;
+}
+.deleteModel {   
+    display: none;
+    position: fixed;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.5); 
+    justify-content: center;
+    align-items: center;
+}
+.model{
+    background-color:#FFFFFF ;
+    border-radius: 8px;
+    width: 700px; height: 417px;
+}
+
+.model1{
+    background-color:#FFFFFF ;
+    border-radius: 8px;
+    width: 500px; height: 268px;
+}
+
+.icon-warning {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.icon-warning span 
+{
+    color: #d93025;
+    font-size: 24px;
+    font-weight: bold;
+    border: 2px solid #d93025;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.actions {
+    display: flex;
+    gap: 15px;
+    margin-left: 300px;
+}
+
+.btnCancel , .btnDelete {
+    padding: 10px 25px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+  
+}
+
+strong {
+    color: black;
+}
+
+.btnCancel {
+    background-color: white;
+    color: #5f6368;
+    border: 1px solid #dadce0;
+}
+
+.btnCancel:hover {
+     background-color: #f8f9fa;
+ }
+
+.btnDelete {
+    background-color: #d93025;
+    color: white;
+}
+
+.btnDelete:hover {
+     background-color: #b3261e;
+        }
